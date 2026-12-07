@@ -33,20 +33,7 @@
   </a>
 </p>
 
----
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=yashucoder11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=yashucoder11&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashucoder11&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
 ## 💡 Developer Mindset
 
 <p align="center">
